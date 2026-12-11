@@ -19,7 +19,7 @@ A FastAPI-based chat application that integrates with OpenAI's language models f
 
 1. **Clone or download the project**
    ```bash
-   cd "c:\Users\c9har\Desktop\Learning\Python - Andre"
+   cd openai-simple-stream-QnA
    ```
 
 2. **Create and activate virtual environment**
@@ -73,7 +73,6 @@ Both endpoints provide interactive API exploration and testing capabilities.
 ├── requirements.txt         # Project dependencies
 ├── .env.example             # Environment variables template
 ├── .gitignore              # Git ignore rules
-├── ftp.py                  # FTP utilities
 ├── api/                    # API endpoints
 │   └── chat.py            # Chat endpoint
 ├── app/                    # Application core
