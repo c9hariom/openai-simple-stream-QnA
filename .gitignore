@@ -52,3 +52,9 @@ htmlcov/
 
 # OS
 Thumbs.db
+
+# Local artifacts
+.ipynb_checkpoints/
+.virtual_documents/
+*.langchain.db
+*.mp3
